@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as the backend entry point with no implemented functionality.",
+  "feature_evidence.json": "Feature evidence report mapping portfolio features (Hero, About, Projects, Contact, Navigation) to their implementing source files, components, and test IDs with high confidence.",
+  "frontend-file-summaries.txt": "JSON document containing one-line descriptions of each frontend source file, summarizing their purpose and key implementation details.",
+  "frontend/index.css": "Tailwind base CSS file defining OKLCH-based CSS custom properties for light and dark color themes including background, foreground, chart, and sidebar tokens.",
+  "frontend/index.html": "Minimal HTML entry point titled 'My Portfolio' that mounts the React app into a root div and loads the main TSX module.",
+  "frontend/src/App.tsx": "Root React component that composes Navigation, HeroSection, AboutSection, ProjectsSection, ContactSection, and Footer into a single-page portfolio layout.",
+  "frontend/src/components/AboutSection.tsx": "Two-column About Me section displaying a bio on the left and a skill tag grid plus experience stats (years, projects, clients) on the right.",
+  "frontend/src/components/ContactSection.tsx": "Contact section rendering four styled link cards for Email, GitHub, LinkedIn, and Twitter/X using Lucide and react-icons/si brand icons with hover animations.",
+  "frontend/src/components/Footer.tsx": "Site footer displaying a copyright notice with the current year and a caffeine.ai attribution link with UTM tracking parameters.",
+  "frontend/src/components/HeroSection.tsx": "Full-screen hero section with a background image, avatar, animated name and tagline, and two CTA buttons that smooth-scroll to the Projects and Contact sections.",
+  "frontend/src/components/Navigation.tsx": "Fixed top navigation bar with smooth-scroll links, active section highlighting via underline indicator, scroll-based background blur, and a responsive mobile hamburger menu.",
+  "frontend/src/components/ProjectCard.tsx": "Reusable card component that displays a project thumbnail, title, description, technology tags, and an external link button with hover animations.",
+  "frontend/src/components/ProjectsSection.tsx": "Portfolio section that renders a grid of three hardcoded ProjectCards and a GitHub CTA link, with a centered header and section layout.",
+  "frontend/src/hooks/useActiveSection.ts": "Custom hook that uses IntersectionObserver to track which of the four page sections is most visible and returns its id as the active section string.",
+  "frontend/src/hooks/useActor.ts": "Custom hook that creates and caches an ICP backend actor (anonymous or authenticated) using React Query, and invalidates dependent queries whenever the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides an InternetIdentityProvider context and useInternetIdentity hook that manage DFINITY AuthClient lifecycle, login/logout flow, and identity persistence across page reloads.",
+  "frontend/src/index.css": "Global stylesheet that imports Google Fonts, defines a permanent dark-mode OKLCH color palette via CSS variables, and adds Tailwind utility classes for gold gradients, card hover effects, nav blur, and skill tags.",
+  "frontend/src/main.tsx": "Application entry point that mounts the React app wrapped with TanStack QueryClientProvider and InternetIdentityProvider.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration for the frontend, defining dark mode, custom color palettes (gold, charcoal, oklch CSS variables), custom fonts (Playfair Display, Inter), and plugins for typography, container queries, and animations.",
+  "project_state.json": "Tracks the current state of the personal portfolio project, including versioning, architectural notes, existing features (hero, about, projects, contact, nav, dark theme), image requirements, and new feature requests."
+}

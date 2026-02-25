@@ -1,0 +1,144 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Personal Portfolio Website - Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create a Hero section at the top of the page with profile photo placeholder, name, tagline, and CTA button that scrolls to projects",
+      "acceptanceCriteria": [
+        "Hero section is the first visible section on page load.",
+        "Profile photo placeholder is displayed prominently.",
+        "Name and tagline text are clearly visible.",
+        "CTA button smoothly scrolls to the projects section when clicked."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create Hero section component featuring the generated avatar placeholder image (frontend/public/assets/generated/avatar-placeholder.dim_400x400.png), owner name, tagline, and a CTA button with smooth scroll functionality to the projects section. Use the generated background texture (frontend/public/assets/generated/hero-bg.dim_1440x900.png) as the section background."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the HeroSection component as the first visible section in the app. Wire it into the main page layout so it appears at the top on page load."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Create an 'About Me' section with bio paragraph and skills list displayed as visual tags or badges",
+      "acceptanceCriteria": [
+        "About Me section is reachable via page scroll.",
+        "Bio text placeholder is displayed in a readable layout.",
+        "Skills are shown as visual tags or badges."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/AboutSection.tsx",
+          "operation": "create",
+          "description": "Create About Me section component containing a bio paragraph placeholder and a skills list rendered as visual tags or badges. Use Tailwind CSS classes to style the tags with the amber/gold accent color."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the AboutSection component below the Hero section, ensuring it is reachable via scrolling and properly anchored for navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create a 'Projects' section displaying a responsive grid of project cards with thumbnails, titles, descriptions, and links",
+      "acceptanceCriteria": [
+        "Projects section contains at least three sample project cards.",
+        "Each card displays a thumbnail, title, description, and link.",
+        "Grid layout is responsive across desktop and mobile screen sizes."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ProjectCard.tsx",
+          "operation": "create",
+          "description": "Create a reusable ProjectCard component that displays a project thumbnail image, title, short description, and a 'View Project' link button. Accept props for thumbnail path, title, description, and link URL."
+        },
+        {
+          "path": "frontend/src/components/ProjectsSection.tsx",
+          "operation": "create",
+          "description": "Create Projects section component that renders a responsive grid of ProjectCard components. Include at least three sample cards using the generated project thumbnail images: frontend/public/assets/generated/project-thumb-1.dim_800x500.png, frontend/public/assets/generated/project-thumb-2.dim_800x500.png, and frontend/public/assets/generated/project-thumb-3.dim_800x500.png. Ensure the grid layout adapts to desktop and mobile screen sizes using Tailwind responsive utilities."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the ProjectsSection component below the About section, ensuring it is reachable via scrolling and properly anchored with an id for navigation targeting."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create a 'Contact' section at the bottom with social/contact links displayed as icon buttons or styled links",
+      "acceptanceCriteria": [
+        "Contact section is the last section on the page.",
+        "At least three contact/social link placeholders are shown.",
+        "Links open in a new tab."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ContactSection.tsx",
+          "operation": "create",
+          "description": "Create Contact section component displaying at least three social/contact link placeholders (Email, GitHub, LinkedIn) as icon buttons or styled links. Ensure all links open in a new tab using target='_blank' and rel='noopener noreferrer'. Use Lucide React icons for visual representation."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the ContactSection component as the last section at the bottom of the page, ensuring it is properly anchored for navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add a fixed top navigation bar with anchor links to each section that highlights the active section on scroll",
+      "acceptanceCriteria": [
+        "Navigation bar is visible and fixed at the top on all pages.",
+        "Clicking a nav link smoothly scrolls to the corresponding section.",
+        "Active nav link is visually highlighted based on scroll position."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Navigation.tsx",
+          "operation": "create",
+          "description": "Create a fixed top navigation bar component with anchor links to Hero, About, Projects, and Contact sections. Implement smooth scrolling functionality when links are clicked. Use scroll position detection logic to highlight the active nav link based on which section is currently visible in the viewport."
+        },
+        {
+          "path": "frontend/src/hooks/useActiveSection.ts",
+          "operation": "create",
+          "description": "Create a custom hook that detects the currently active section based on scroll position using IntersectionObserver or scroll event listeners. Return the active section ID to be used by the Navigation component for highlighting."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Navigation component at the top of the app so it remains fixed and visible across all scroll positions. Ensure all sections have corresponding id attributes (hero, about, projects, contact) for anchor link targeting."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Apply a cohesive dark-mode visual theme with dark charcoal backgrounds, warm off-white typography, amber/gold accents, and clean sans-serif fonts",
+      "acceptanceCriteria": [
+        "All sections share a consistent color palette and typography.",
+        "Accent color is applied consistently to buttons, highlights, and interactive elements.",
+        "The design looks polished and professional on both desktop and mobile."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update global CSS with dark-mode theme variables: dark charcoal backgrounds (#1a1a1a, #2a2a2a), warm off-white text (#f5f5f0), and amber/gold accent colors (#d97706, #f59e0b). Apply these variables to body and base elements. Ensure clean sans-serif font stack is declared globally."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme configuration to include custom dark charcoal background colors, warm off-white text colors, and amber/gold accent colors matching the design system. Add generous spacing scale and typography settings for bold section headings and professional layouts."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "kind": "build_request",
+  "title": "Personal Portfolio Website",
+  "projectName": "My Portfolio",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a Hero section at the top of the page featuring a placeholder profile photo, the owner's name, a short tagline, and a call-to-action button (e.g., 'View My Work') that scrolls to the projects section.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "i want build a portfolio of mine"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section is the first visible section on page load.",
+        "Profile photo placeholder is displayed prominently.",
+        "Name and tagline text are clearly visible.",
+        "CTA button smoothly scrolls to the projects section when clicked."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create an 'About Me' section containing a bio paragraph and a skills list (e.g., displayed as tags or badges).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "i want build a portfolio of mine"
+        ]
+      },
+      "acceptanceCriteria": [
+        "About Me section is reachable via page scroll.",
+        "Bio text placeholder is displayed in a readable layout.",
+        "Skills are shown as visual tags or badges."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a 'Projects' section displaying a grid of project cards. Each card should show a project thumbnail placeholder, title, short description, and a link button (e.g., 'View Project').",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "i want build a portfolio of mine"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Projects section contains at least three sample project cards.",
+        "Each card displays a thumbnail, title, description, and link.",
+        "Grid layout is responsive across desktop and mobile screen sizes."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create a 'Contact' section at the bottom of the page with social/contact links (e.g., Email, GitHub, LinkedIn) displayed as icon buttons or styled links.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "i want build a portfolio of mine"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact section is the last section on the page.",
+        "At least three contact/social link placeholders are shown.",
+        "Links open in a new tab."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add a fixed top navigation bar with anchor links to each section (Hero, About, Projects, Contact) that highlights the active section as the user scrolls.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "i want build a portfolio of mine"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Navigation bar is visible and fixed at the top on all pages.",
+        "Clicking a nav link smoothly scrolls to the corresponding section.",
+        "Active nav link is visually highlighted based on scroll position."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Apply a cohesive dark-mode visual theme inspired by a minimal editorial aesthetic — dark charcoal backgrounds, warm off-white typography, subtle amber/gold accent colors, and clean sans-serif fonts. Use generous whitespace and bold section headings for a professional, modern feel consistent across all sections.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "i want build a portfolio of mine"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All sections share a consistent color palette and typography.",
+        "Accent color is applied consistently to buttons, highlights, and interactive elements.",
+        "The design looks polished and professional on both desktop and mobile."
+      ]
+    }
+  ],
+  "constraints": [],
+  "nonGoals": [
+    "Backend data storage or CMS for portfolio content.",
+    "User authentication or login.",
+    "Blog or article publishing functionality.",
+    "Real-time contact form with email delivery."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Minimal dark abstract background texture with subtle geometric line patterns, warm dark charcoal tones (hero-bg.dim_1440x900.png)",
+      "Circular profile photo placeholder avatar with a neutral silhouette on a dark background (avatar-placeholder.dim_400x400.png)",
+      "Abstract placeholder thumbnail for a project card, dark background with a glowing amber accent shape (project-thumb-1.dim_800x500.png)",
+      "Abstract placeholder thumbnail for a project card, dark background with soft teal geometric accent (project-thumb-2.dim_800x500.png)",
+      "Abstract placeholder thumbnail for a project card, dark background with warm gradient overlay (project-thumb-3.dim_800x500.png)"
+    ],
+    "edits": []
+  }
+}

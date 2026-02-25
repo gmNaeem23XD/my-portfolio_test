@@ -1,0 +1,121 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-hero-section-at-the-top-of-the-page-featuring-a-placeholder-profile-photo-the-owner-s-name-a-short-tagline-and-a-call-to-action-button-e-g-view-my-work-that-scrolls-to-the-projects-section",
+      "featureTitle": "Create a Hero section at the top of the page featuring a placeholder profile photo, the owner's name, a short tagline, and a call-to-action button (e.g., 'View My Work') that scrolls to the projects section.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/HeroSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-an-about-me-section-containing-a-bio-paragraph-and-a-skills-list-e-g-displayed-as-tags-or-badges",
+      "featureTitle": "Create an 'About Me' section containing a bio paragraph and a skills list (e.g., displayed as tags or badges).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/AboutSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-projects-section-displaying-a-grid-of-project-cards-each-card-should-show-a-project-thumbnail-placeholder-title-short-description-and-a-link-button-e-g-view-project",
+      "featureTitle": "Create a 'Projects' section displaying a grid of project cards. Each card should show a project thumbnail placeholder, title, short description, and a link button (e.g., 'View Project').",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ProjectCard.tsx",
+        "frontend/src/components/ProjectsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-contact-section-at-the-bottom-of-the-page-with-social-contact-links-e-g-email-github-linkedin-displayed-as-icon-buttons-or-styled-links",
+      "featureTitle": "Create a 'Contact' section at the bottom of the page with social/contact links (e.g., Email, GitHub, LinkedIn) displayed as icon buttons or styled links.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ContactSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-fixed-top-navigation-bar-with-anchor-links-to-each-section-hero-about-projects-contact-that-highlights-the-active-section-as-the-user-scrolls",
+      "featureTitle": "Add a fixed top navigation bar with anchor links to each section (Hero, About, Projects, Contact) that highlights the active section as the user scrolls.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Navigation.tsx",
+        "frontend/src/hooks/useActiveSection.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-cohesive-dark-mode-visual-theme-inspired-by-a-minimal-editorial-aesthetic-dark-charcoal-backgrounds-warm-off-white-typography-subtle-amber-gold-accent-colors-and-clean-sans-serif-fonts-use-generous-whitespace-and-bold-section-headings-for-a-professional-modern-feel-consistent-across-all-sections",
+      "featureTitle": "Apply a cohesive dark-mode visual theme inspired by a minimal editorial aesthetic — dark charcoal backgrounds, warm off-white typography, subtle amber/gold accent colors, and clean sans-serif fonts. Use generous whitespace and bold section headings for a professional, modern feel consistent across all sections.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

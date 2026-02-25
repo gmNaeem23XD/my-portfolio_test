@@ -1,0 +1,13 @@
+{
+  "frontend/src/index.css": "Global styles with dark charcoal OKLCH color system, Google Fonts import for Playfair Display and Inter, custom utility classes for gold gradient text, skill tags, card hover effects, and nav blur.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with custom serif/sans font families, gold and charcoal color palettes, gold-glow and card-dark box shadows, and fade-up/fade-in keyframe animations.",
+  "frontend/src/hooks/useActiveSection.ts": "Custom hook using IntersectionObserver to track which portfolio section (hero, about, projects, contact) is most visible in the viewport, returning the active section ID.",
+  "frontend/src/components/Navigation.tsx": "Fixed top navigation bar with logo, desktop anchor links, mobile hamburger menu, scroll-based background blur, and active section highlighting via underline indicator.",
+  "frontend/src/components/HeroSection.tsx": "Full-screen hero section with background image, avatar, animated name/tagline, and two CTA buttons (View My Work scrolls to projects, Get In Touch scrolls to contact).",
+  "frontend/src/components/AboutSection.tsx": "Two-column About Me section with bio paragraphs on the left and skill tags plus experience stats (years, projects, clients) on the right.",
+  "frontend/src/components/ProjectCard.tsx": "Reusable project card component with hover-zoom thumbnail, tag badges, title, description, and an external \"View Project\" link with animated arrow icon.",
+  "frontend/src/components/ProjectsSection.tsx": "Responsive 3-column grid of ProjectCard components with three sample projects, section header, and a GitHub CTA link at the bottom.",
+  "frontend/src/components/ContactSection.tsx": "Contact section with four styled link cards (Email, GitHub, LinkedIn, Twitter/X) using Lucide and react-icons/si brand icons, plus an availability status badge.",
+  "frontend/src/components/Footer.tsx": "Site footer with copyright year, owner name, and caffeine.ai attribution link with UTM tracking parameters.",
+  "frontend/src/App.tsx": "Root app component that composes Navigation, HeroSection, AboutSection, ProjectsSection, ContactSection, and Footer into a single-page portfolio layout."
+}

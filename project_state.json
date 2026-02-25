@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Personal portfolio website for the user, showcasing their work and information.",
+  "architectural_notes": [
+    "Static personal portfolio website built with HTML/CSS/JS"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Minimal dark abstract background texture with subtle geometric line patterns, warm dark charcoal tones (hero-bg.dim_1440x900.png)\n- Circular profile photo placeholder avatar with a neutral silhouette on a dark background (avatar-placeholder.dim_400x400.png)\n- Abstract placeholder thumbnail for a project card, dark background with a glowing amber accent shape (project-thumb-1.dim_800x500.png)\n- Abstract placeholder thumbnail for a project card, dark background with soft teal geometric accent (project-thumb-2.dim_800x500.png)\n- Abstract placeholder thumbnail for a project card, dark background with warm gradient overlay (project-thumb-3.dim_800x500.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-hero-section-at-the-top-of-the-page-featuring-a-placeholder-profile-photo-the-owner-s-name-a-short-tagline-and-a-call-to-action-button-e-g-view-my-work-that-scrolls-to-the-projects-section",
+      "title": "Create a Hero section at the top of the page featuring a placeholder profile photo, the owner's name, a short tagline, and a call-to-action button (e.g., 'View My Work') that scrolls to the projects section.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-me-section-containing-a-bio-paragraph-and-a-skills-list-e-g-displayed-as-tags-or-badges",
+      "title": "Create an 'About Me' section containing a bio paragraph and a skills list (e.g., displayed as tags or badges).",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-projects-section-displaying-a-grid-of-project-cards-each-card-should-show-a-project-thumbnail-placeholder-title-short-description-and-a-link-button-e-g-view-project",
+      "title": "Create a 'Projects' section displaying a grid of project cards. Each card should show a project thumbnail placeholder, title, short description, and a link button (e.g., 'View Project').",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-contact-section-at-the-bottom-of-the-page-with-social-contact-links-e-g-email-github-linkedin-displayed-as-icon-buttons-or-styled-links",
+      "title": "Create a 'Contact' section at the bottom of the page with social/contact links (e.g., Email, GitHub, LinkedIn) displayed as icon buttons or styled links.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-fixed-top-navigation-bar-with-anchor-links-to-each-section-hero-about-projects-contact-that-highlights-the-active-section-as-the-user-scrolls",
+      "title": "Add a fixed top navigation bar with anchor links to each section (Hero, About, Projects, Contact) that highlights the active section as the user scrolls.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-dark-mode-visual-theme-inspired-by-a-minimal-editorial-aesthetic-dark-charcoal-backgrounds-warm-off-white-typography-subtle-amber-gold-accent-colors-and-clean-sans-serif-fonts-use-generous-whitespace-and-bold-section-headings-for-a-professional-modern-feel-consistent-across-all-sections",
+      "title": "Apply a cohesive dark-mode visual theme inspired by a minimal editorial aesthetic — dark charcoal backgrounds, warm off-white typography, subtle amber/gold accent colors, and clean sans-serif fonts. Use generous whitespace and bold section headings for a professional, modern feel consistent across all sections.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Hero/intro section with name, photo, and tagline",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "About me section with bio and skills",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Portfolio/projects showcase section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Contact section with links or form",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "My Portfolio",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
